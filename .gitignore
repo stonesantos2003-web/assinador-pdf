@@ -1,0 +1,21 @@
+# Chaves privadas e segredos — NUNCA publicar
+*.p12
+*.pfx
+*.key
+*.pem
+!exemplos/*.crt
+certificados/
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Saídas locais
+*_assinado.pdf
+*_adulterado.pdf
+!exemplos/*_assinado.pdf
+!exemplos/*_adulterado.pdf
